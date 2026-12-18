@@ -1,0 +1,17 @@
+{
+  "name": "ceo-time-audit-decision-matrix",
+  "displayName": "Kiểm toán thời gian CEO và áp dụng khung ra quyết định 1-way / 2-way door",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ceo-time-audit-decision-matrix",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm toán thời gian CEO và áp dụng khung ra quyết định 1-way / 2-way door - Giải phóng 10-15 giờ mỗi tuần cho CEO thông qua kiểm toán lịch làm việc thực tế | AI Skill Chiến lược CEO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ceo-time-audit-decision-matrix cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ceo-time-audit-decision-matrix"
+  ]
+}
